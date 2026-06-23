@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>勇者純平ギルド | 公式サイト</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Noto+Serif+JP:wght@400;600;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-mark">⚔</span>
+      <span class="logo-text">勇者純平ギルド</span>
+    </div>
+    <nav class="main-nav">
+      <a href="#guild">ギルド紹介</a>
+      <a href="#board">依頼掲示板</a>
+      <a href="#recruit">仲間募集</a>
+      <a href="#records">冒険実績</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-sub">FANTASY ADVENTURER'S GUILD</p>
+    <h1 class="hero-title">勇者純平ギルド</h1>
+    <p class="hero-desc">剣と魔法の世界に、新たな伝説を刻め。</p>
+    <a href="#board" class="hero-btn">依頼を確認する</a>
+  </div>
+  <div class="hero-divider"></div>
+</section>
+
+<main>
+
+  <section id="guild" class="section guild-section">
+    <div class="section-inner">
+      <h2 class="section-title"><span>ギルド紹介</span></h2>
+      <p class="section-text">
+        勇者純平ギルドは、王国南方の交易都市「フェルディア」に拠点を置く、歴史ある冒険者ギルドです。
+        創設者である勇者純平の理念「弱きを助け、悪を討つ」のもと、駆け出しの冒険者からベテランの英雄まで、
+        多くの仲間たちがこの旗のもとに集っています。
+      </p>
+      <div class="guild-cards">
+        <div class="guild-card">
+          <div class="card-icon">🏰</div>
+          <h3>本拠地</h3>
+          <p>交易都市フェルディア中央広場、大聖堂跡の旧城塞を改装したギルドホール。</p>
+        </div>
+        <div class="guild-card">
+          <div class="card-icon">📜</div>
+          <h3>理念</h3>
+          <p>「弱きを助け、悪を討つ」を掲げ、依頼人と冒険者双方の信頼を最優先に活動。</p>
+        </div>
+        <div class="guild-card">
+          <div class="card-icon">🛡</div>
+          <h3>ランク制度</h3>
+          <p>F級からS級まで七段階のランク制度を採用。実績に応じて昇格審査を実施。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="board" class="section board-section">
+    <div class="section-inner">
+      <h2 class="section-title"><span>依頼掲示板</span></h2>
+      <p class="section-text">現在ギルドに寄せられている依頼の一部をご紹介します。詳細はギルドホール窓口にて。</p>
+      <div class="quest-list">
+        <div class="quest-card quest-s">
+          <div class="quest-rank">S</div>
+          <div class="quest-body">
+            <h3>古竜「黒翼のヴァルガレス」討伐</h3>
+            <p>北方山岳地帯にて目撃情報多数。被害拡大の恐れあり。複数パーティでの連携推奨。</p>
+            <div class="quest-meta"><span>依頼主：フェルディア領主</span><span>報酬：金貨3000枚</span></div>
+          </div>
+        </div>
+        <div class="quest-card quest-a">
+          <div class="quest-rank">A</div>
+          <div class="quest-body">
+            <h3>呪われし遺跡「忘却の塔」調査</h3>
+            <p>侵入した冒険者数名が消息を絶つ。生存者の捜索と原因の解明を求める。</p>
+            <div class="quest-meta"><span>依頼主：考古学者ギルド</span><span>報酬：金貨800枚</span></div>
+          </div>
+        </div>
+        <div class="quest-card quest-b">
+          <div class="quest-rank">B</div>
+          <div class="quest-body">
+            <h3>商隊護衛（東方街道）</h3>
+            <p>魔物の群れが頻出する街道での護衛任務。往復7日間を予定。</p>
+            <div class="quest-meta"><span>依頼主：商人組合</span><span>報酬：金貨300枚</span></div>
+          </div>
+        </div>
+        <div class="quest-card quest-c">
+          <div class="quest-rank">C</div>
+          <div class="quest-body">
+            <h3>薬草採取（霧の森）</h3>
+            <p>解毒薬の材料となる希少薬草「月影草」の採取依頼。</p>
+            <div class="quest-meta"><span>依頼主：薬師組合</span><span>報酬：金貨80枚</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recruit" class="section recruit-section">
+    <div class="section-inner">
+      <h2 class="section-title"><span>仲間募集</span></h2>
+      <p class="section-text">勇者純平ギルドでは、共に困難へ立ち向かう新たな仲間を募集しています。</p>
+      <div class="recruit-grid">
+        <div class="recruit-card">
+          <h3>剣士・戦士職</h3>
+          <p>前線で仲間を守る盾となる存在。経験不問、熱意を歓迎します。</p>
+        </div>
+        <div class="recruit-card">
+          <h3>魔導士・術師職</h3>
+          <p>攻撃魔法、補助魔法を問わず歓迎。研究熱心な方も活躍できます。</p>
+        </div>
+        <div class="recruit-card">
+          <h3>斥候・盗賊職</h3>
+          <p>探索、解錠、罠の対処など、パーティの目と手となる重要な役割。</p>
+        </div>
+        <div class="recruit-card">
+          <h3>聖職者・治癒師</h3>
+          <p>傷ついた仲間を癒し、パーティの生命線を担う頼れる存在。</p>
+        </div>
+      </div>
+      <div class="recruit-cta">
+        <p>入会希望の方は、ギルドホール受付にて簡易試験を受けてください。</p>
+        <a href="#" class="hero-btn">入会案内を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="records" class="section records-section">
+    <div class="section-inner">
+      <h2 class="section-title"><span>冒険実績</span></h2>
+      <div class="records-stats">
+        <div class="stat-box">
+          <span class="stat-num">1,248</span>
+          <span class="stat-label">完了依頼数</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">327</span>
+          <span class="stat-label">登録冒険者数</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">42</span>
+          <span class="stat-label">討伐した大型魔物</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">15</span>
+          <span class="stat-label">創設からの年数</span>
+        </div>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="timeline-year">第15年</span>
+          <p>古竜ヴァルガレス討伐隊、北方山岳へ出発。</p>
+        </li>
+        <li>
+          <span class="timeline-year">第14年</span>
+          <p>「黒の使徒」討伐により、王国より特別功労章を授与。</p>
+        </li>
+        <li>
+          <span class="timeline-year">第10年</span>
+          <p>登録冒険者数300名を突破、フェルディア最大のギルドに成長。</p>
+        </li>
+        <li>
+          <span class="timeline-year">第1年</span>
+          <p>勇者純平により、旧城塞にてギルド設立。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 勇者純平ギルド. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById('navToggle').addEventListener('click', function() {
+  document.querySelector('.main-nav').classList.toggle('open');
+  this.classList.toggle('active');
+});
+</script>
+</body>
+</html>
